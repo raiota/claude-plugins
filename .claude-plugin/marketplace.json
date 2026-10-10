@@ -1,0 +1,36 @@
+{
+  "name": "raiota",
+  "description": "raiota の個人用 Claude Code プラグイン置き場",
+  "owner": {
+    "name": "raiota",
+    "url": "https://github.com/raiota"
+  },
+  "plugins": [
+    {
+      "name": "voicevox",
+      "source": "./plugins/voicevox",
+      "description": "VOICEVOX で読み上げる MCP サーバー。依存は package-lock.json で固定し、セッション開始時に VOICEVOX ENGINE（Docker）の起動を確認する",
+      "author": {
+        "name": "raiota"
+      },
+      "repository": "https://github.com/raiota/claude-plugins",
+      "keywords": ["voicevox", "tts", "mcp", "notification"],
+      "category": "productivity"
+    },
+    {
+      "name": "raiota-slides",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/raiota/raiota-slides-skill.git",
+        "path": "plugins/raiota-slides"
+      },
+      "description": "HTML スライドを組むための個人用テンプレート（Catppuccin Latte 配色・16 レイアウト）",
+      "author": {
+        "name": "raiota"
+      },
+      "repository": "https://github.com/raiota/raiota-slides-skill",
+      "keywords": ["slides", "presentation", "html", "template"],
+      "category": "productivity"
+    }
+  ]
+}
