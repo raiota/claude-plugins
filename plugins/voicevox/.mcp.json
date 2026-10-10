@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "voicevox": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/node_modules/@t09tanaka/mcp-simple-voicevox/dist/index.js"]
+    }
+  }
+}

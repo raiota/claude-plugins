@@ -1,0 +1,10 @@
+{
+  "name": "voicevox",
+  "description": "VOICEVOX で読み上げる MCP サーバー（@t09tanaka/mcp-simple-voicevox）。依存は package-lock.json で固定し、セッション開始時に VOICEVOX ENGINE の起動を確認する。",
+  "author": {
+    "name": "raiota",
+    "url": "https://github.com/raiota"
+  },
+  "repository": "https://github.com/raiota/claude-plugins",
+  "keywords": ["voicevox", "tts", "mcp", "notification"]
+}

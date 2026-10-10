@@ -1,0 +1,9 @@
+{
+  "name": "raiota-voicevox-plugin",
+  "private": true,
+  "description": "Runtime dependencies of the voicevox Claude Code plugin (installed from package-lock.json by Claude Code)",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@t09tanaka/mcp-simple-voicevox": "0.3.0"
+  }
+}
