@@ -1,0 +1,11 @@
+version: 2
+updates:
+  # voicevox プラグインの実行時依存（package-lock.json）。
+  # 公開直後のバージョンは避ける（dotfiles の pnpm / bun と同じ 3 日）。
+  - package-ecosystem: "npm"
+    directory: "/plugins/voicevox"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 3
+      semver-major-days: 30
